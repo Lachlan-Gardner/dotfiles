@@ -1,0 +1,33 @@
+2026/11/27-12:53:40.365 9a6 Reusing MANIFEST /home/Lachlan/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/27-12:53:40.365 9a6 Recovering log #3
+2026/11/27-12:53:40.371 9a6 Reusing old log /home/Lachlan/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/000003.log 
+2026/11/29-12:16:55.997 9bd Level-0 table #5: started
+2026/11/29-12:16:56.023 9bd Level-0 table #5: 1255372 bytes OK
+2026/11/29-12:16:56.028 9bd Delete type=0 #3
+2026/11/30-13:56:41.367 9be Level-0 table #7: started
+2026/11/30-13:56:41.407 9be Level-0 table #7: 1248495 bytes OK
+2026/11/30-13:56:41.411 9be Delete type=0 #4
+2026/11/30-13:57:59.817 9bd Compacting 1@1 + 1@2 files
+2026/11/30-13:57:59.845 9bd Generated table #8@1: 645 keys, 158944 bytes
+2026/11/30-13:57:59.845 9bd Compacted 1@1 + 1@2 files => 158944 bytes
+2026/11/30-13:57:59.848 9bd compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/30-13:57:59.849 9bd Delete type=2 #5
+2026/11/30-13:57:59.849 9bd Delete type=2 #7
+2026/11/30-15:31:13.385 9bd Level-0 table #10: started
+2026/11/30-15:31:13.414 9bd Level-0 table #10: 1261180 bytes OK
+2026/11/30-15:31:13.421 9bd Delete type=0 #6
+2026/12/01-10:15:14.525 9bd Compacting 1@1 + 1@2 files
+2026/12/01-10:15:14.544 9bd Generated table #11@1: 574 keys, 126512 bytes
+2026/12/01-10:15:14.544 9bd Compacted 1@1 + 1@2 files => 126512 bytes
+2026/12/01-10:15:14.548 9bd compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-10:15:14.548 9bd Delete type=2 #10
+2026/12/01-10:15:14.548 9bd Delete type=2 #8
+2026/12/01-12:12:17.193 9bd Level-0 table #13: started
+2026/12/01-12:12:17.216 9bd Level-0 table #13: 1264249 bytes OK
+2026/12/01-12:12:17.220 9bd Delete type=0 #9
+2026/12/01-12:15:14.296 9bd Compacting 1@1 + 1@2 files
+2026/12/01-12:15:14.309 9bd Generated table #14@1: 842 keys, 192477 bytes
+2026/12/01-12:15:14.309 9bd Compacted 1@1 + 1@2 files => 192477 bytes
+2026/12/01-12:15:14.312 9bd compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-12:15:14.312 9bd Delete type=2 #13
+2026/12/01-12:15:14.312 9bd Delete type=2 #11

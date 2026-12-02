@@ -149,6 +149,7 @@ disable_while_typing = true
 "Mod+W" = { action = "window-close", repeat = false }
 "Alt+R" = { action = "spawn:rofi-app-menu.sh", repeat = false }
 "Alt+P" = { action = "spawn:rofi-power-menu", repeat = false }
+"Alt+Q" = { action = "spawn:Clipboard-History", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
@@ -163,6 +164,7 @@ disable_while_typing = true
 "XF86MonBrightnessUp" = { action = "spawn:brightnessctl -e4 -n2 set 5%+", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn:brightnessctl -e4 -n2 set 5%-", allow_when_locked = true }
 "F11" = { action = "spawn:Screenshot", repeat = false }
+"F12" = { action = "spawn:wlr-randr --output eDP-1 --toggle", repeat = false }
 
 # Focus and movement
 "Alt+Left" = "window-focus-left"
@@ -174,10 +176,10 @@ disable_while_typing = true
 "Alt+K" = "workspace-previous"
 "Alt+L" = "window-focus-right"
 "Alt+F1" = "window-focus-next"
-"Alt+Shift+Left" = "column-move-left"
-"Alt+Shift+Down" = "window-move-down"
-"Alt+Shift+Up" = "window-move-up"
-"Alt+Shift+Right" = "column-move-right"
+"Alt+Shift+H" = "column-move-left"
+"Alt+Shift+J" = "window-move-down"
+"Alt+Shift+K" = "window-move-up"
+"Alt+Shift+L" = "column-move-right"
 
 # Window state and layout
 "Mod+Y" = { action = "window-toggle-floating", repeat = false }
